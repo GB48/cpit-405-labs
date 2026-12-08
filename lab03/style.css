@@ -1,0 +1,6 @@
+/* Part 1: .image-preview img styling (pending target figure check) */
+.image-preview img {
+  border-style: solid;
+  border-width: 10px;
+  border-color: lightskyblue lightpink lightgreen lightsalmon;
+}
