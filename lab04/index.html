@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPIT-405 Lab 4 - Auto Parts Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Great Auto Parts - Order Form</h1>
+    <form action="#" method="post">
+      <label for="first-name">First Name</label>
+      <input type="text" id="first-name" name="first_name" placeholder="Enter your first name" required>
+
+      <label for="last-name">Last Name</label>
+      <input type="text" id="last-name" name="last_name" placeholder="Enter your last name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+      <label for="make">Make</label>
+      <input type="text" id="make" name="make" placeholder="Make" required>
+
+      <label for="model">Model</label>
+      <input type="text" id="model" name="model" placeholder="Model" required>
+
+      <label for="year">Year</label>
+      <input type="number" id="year" name="year" placeholder="Year" min="1950" max="2030" required>
+
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="part">Spare Part</label>
+      <input type="text" id="part" name="part" placeholder="Enter the spare part you need" required>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" placeholder="Enter the quantity of the spare part you need" min="1" required>
+
+      <label for="comment">Comment</label>
+      <textarea id="comment" name="comment" rows="4" placeholder="Enter your comment"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
